@@ -8,7 +8,7 @@
   --brown-soft: #806057;
   --white: #ffffff;
   --line: #eadbd3;
-  --shadow: 0 14px 38px rgba(77,48,42,.09);
+  --shadow: 0 14px 38px rgba(77, 48, 42, .09);
 }
 
 * {
@@ -37,7 +37,8 @@ a {
   color: inherit;
 }
 
-button, input {
+button,
+input {
   font: inherit;
 }
 
@@ -49,16 +50,21 @@ button {
   display: none !important;
 }
 
-h1, h2, h3, .footer-name {
+h1,
+h2,
+h3,
+.footer-name {
   font-family: Georgia, "Times New Roman", serif;
 }
 
-h1 em, h2 em {
+h1 em,
+h2 em {
   color: var(--pink-dark);
   font-weight: 400;
 }
 
-/* 2. ACCESSIBILITY */
+/* ACCESSIBILITY */
+
 .skip-link {
   position: absolute;
   left: -9999px;
@@ -74,9 +80,10 @@ h1 em, h2 em {
   left: 10px;
 }
 
-/* 3. HEADER AND NAVIGATION */
+/* HEADER */
+
 .site-header {
-  min-height: 104px;
+  min-height: 100px;
   padding: 8px 5%;
   display: flex;
   align-items: center;
@@ -85,9 +92,9 @@ h1 em, h2 em {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: rgba(255,250,245,.97);
+  background: rgba(255, 250, 245, .97);
   backdrop-filter: blur(14px);
-  box-shadow: 0 3px 18px rgba(77,48,42,.07);
+  box-shadow: 0 3px 18px rgba(77, 48, 42, .07);
 }
 
 .brand {
@@ -97,8 +104,8 @@ h1 em, h2 em {
 }
 
 .brand img {
-  width: 220px;
-  height: 94px;
+  width: 205px;
+  height: 88px;
   object-fit: contain;
 }
 
@@ -106,12 +113,12 @@ h1 em, h2 em {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 7px;
+  gap: 5px;
 }
 
 .main-nav a {
   display: inline-block;
-  padding: 9px 12px;
+  padding: 9px 11px;
   border-radius: 22px;
   color: var(--brown);
   text-decoration: none;
@@ -147,7 +154,12 @@ h1 em, h2 em {
   transform: translateY(-2px);
 }
 
-/* 4. GENERAL TEXT STYLES */
+/* GENERAL SECTIONS */
+
+.section {
+  padding: 82px 7.5%;
+}
+
 .eyebrow {
   margin: 0 0 14px;
   color: var(--pink-dark);
@@ -155,10 +167,6 @@ h1 em, h2 em {
   letter-spacing: 2.4px;
   font-size: 10px;
   font-weight: 800;
-}
-
-.section {
-  padding: 82px 7.5%;
 }
 
 .section-heading {
@@ -171,7 +179,7 @@ h1 em, h2 em {
 .about-copy h2 {
   margin: 0 0 12px;
   color: var(--brown);
-  font-size: clamp(34px,4vw,46px);
+  font-size: clamp(34px, 4vw, 46px);
   line-height: 1.13;
 }
 
@@ -181,7 +189,8 @@ h1 em, h2 em {
   font-size: 13px;
 }
 
-/* 5. HERO SECTION */
+/* HERO */
+
 .hero {
   min-height: 590px;
   padding: 68px 8.5%;
@@ -190,12 +199,7 @@ h1 em, h2 em {
   align-items: center;
   gap: 5%;
   overflow: hidden;
-  background: linear-gradient(
-    115deg,
-    #f9e9e4 0%,
-    #f5e2dc 58%,
-    #f0dce8 100%
-  );
+  background: linear-gradient(115deg, #f9e9e4 0%, #f5e2dc 58%, #f0dce8 100%);
 }
 
 .hero-copy {
@@ -216,7 +220,7 @@ h1 em, h2 em {
 .hero h1 {
   margin: 0 0 20px;
   color: var(--brown);
-  font-size: clamp(45px,5.1vw,70px);
+  font-size: clamp(45px, 5.1vw, 70px);
   line-height: 1.06;
   letter-spacing: -2px;
 }
@@ -306,14 +310,14 @@ h1 em, h2 em {
   width: 100%;
 }
 
-.hero-products .hero-photo {
+.hero-photo {
   flex: 1.2 1 0;
   min-width: 0;
   height: 350px;
   overflow: hidden;
   border-radius: 47% 47% 24px 24px;
   background: white;
-  box-shadow: 0 20px 48px rgba(77,48,42,.13);
+  box-shadow: 0 20px 48px rgba(77, 48, 42, .13);
   transform: rotate(1.5deg);
 }
 
@@ -335,7 +339,7 @@ h1 em, h2 em {
   border: 7px solid white;
   border-radius: 47% 47% 24px 24px;
   background: white;
-  box-shadow: 0 20px 48px rgba(77,48,42,.13);
+  box-shadow: 0 20px 48px rgba(77, 48, 42, .13);
   transform: rotate(-1.5deg);
   transition: .35s ease;
 }
@@ -369,7 +373,7 @@ h1 em, h2 em {
   justify-content: center;
   line-height: 1.2;
   transform: rotate(8deg);
-  box-shadow: 0 8px 22px rgba(77,48,42,.17);
+  box-shadow: 0 8px 22px rgba(77, 48, 42, .17);
   font-size: 9px;
 }
 
@@ -396,7 +400,8 @@ h1 em, h2 em {
   font-size: 26px;
 }
 
-/* 6. PROMISE BAR */
+/* PROMISE BAR */
+
 .promise-bar {
   min-height: 62px;
   padding: 13px 5%;
@@ -404,7 +409,7 @@ h1 em, h2 em {
   justify-content: center;
   align-items: center;
   flex-wrap: wrap;
-  gap: 12px clamp(18px,4vw,55px);
+  gap: 12px clamp(18px, 4vw, 55px);
   background: var(--brown);
   color: #fff5ed;
   font-size: 9px;
@@ -419,7 +424,8 @@ h1 em, h2 em {
   font-style: normal;
 }
 
-/* 7. CUSTOMER FAVORITES AND MENU */
+/* PRODUCT CARDS */
+
 .best-section {
   background: var(--cream);
 }
@@ -430,7 +436,8 @@ h1 em, h2 em {
 
 .product-grid {
   display: grid;
-  grid-template-columns: repeat(4,minmax(0,1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: stretch;
   gap: 22px;
   max-width: 1160px;
   margin: 0 auto;
@@ -442,10 +449,10 @@ h1 em, h2 em {
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  border: 1px solid rgba(77,48,42,.055);
+  border: 1px solid rgba(77, 48, 42, .055);
   border-radius: 16px;
   background: white;
-  box-shadow: 0 6px 22px rgba(77,48,42,.055);
+  box-shadow: 0 6px 22px rgba(77, 48, 42, .055);
   transition: transform .25s ease, box-shadow .25s ease;
 }
 
@@ -454,20 +461,26 @@ h1 em, h2 em {
   box-shadow: var(--shadow);
 }
 
+/* Fixed image area keeps every product card aligned. */
+
 .product-image {
   position: relative;
-  height: 205px;
-  padding: 15px;
+  width: 100%;
+  height: 210px;
+  padding: 16px;
   display: flex;
   align-items: center;
   justify-content: center;
   overflow: hidden;
-  background: white;
+  background: #fffdfb;
 }
 
 .product-image img {
+  display: block;
   width: 100%;
   height: 100%;
+  max-width: 100%;
+  max-height: 100%;
   object-fit: contain;
   object-position: center;
   transition: transform .3s ease;
@@ -532,7 +545,8 @@ h1 em, h2 em {
   letter-spacing: 1px;
 }
 
-/* 8. MENU SEARCH AND FILTER */
+/* MENU SEARCH AND FILTER */
+
 .menu-toolbar {
   max-width: 1160px;
   margin: -10px auto 25px;
@@ -546,7 +560,7 @@ h1 em, h2 em {
   display: flex;
   align-items: center;
   gap: 9px;
-  width: min(360px,100%);
+  width: min(360px, 100%);
   padding: 10px 15px;
   border: 1px solid var(--line);
   border-radius: 30px;
@@ -599,15 +613,16 @@ h1 em, h2 em {
   font-size: 13px;
 }
 
-/* 9. OFFERS SECTION */
+/* OFFERS */
+
 .offers-section {
   position: relative;
   overflow: hidden;
   padding-top: 92px;
   padding-bottom: 88px;
   background:
-    radial-gradient(circle at 8% 18%,rgba(255,255,255,.72),transparent 24%),
-    radial-gradient(circle at 92% 82%,rgba(255,255,255,.5),transparent 22%),
+    radial-gradient(circle at 8% 18%, rgba(255,255,255,.72), transparent 24%),
+    radial-gradient(circle at 92% 82%, rgba(255,255,255,.5), transparent 22%),
     #f6e4e5;
 }
 
@@ -616,12 +631,12 @@ h1 em, h2 em {
 }
 
 .offers-section .section-heading h2 {
-  font-size: clamp(34px,4.2vw,49px);
+  font-size: clamp(34px, 4.2vw, 49px);
 }
 
 .offer-grid {
   display: grid;
-  grid-template-columns: repeat(3,minmax(0,1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   align-items: stretch;
   gap: 24px;
   max-width: 1160px;
@@ -630,19 +645,20 @@ h1 em, h2 em {
 
 .offer-card {
   min-width: 0;
+  position: relative;
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  border: 1px solid rgba(77,48,42,.07);
+  border: 1px solid rgba(77, 48, 42, .07);
   border-radius: 22px;
   background: #fffaf6;
-  box-shadow: 0 12px 32px rgba(77,48,42,.08);
+  box-shadow: 0 12px 32px rgba(77, 48, 42, .08);
   transition: transform .28s ease, box-shadow .28s ease;
 }
 
 .offer-card:hover {
   transform: translateY(-7px);
-  box-shadow: 0 20px 42px rgba(77,48,42,.14);
+  box-shadow: 0 20px 42px rgba(77, 48, 42, .14);
 }
 
 .offer-visual {
@@ -655,7 +671,7 @@ h1 em, h2 em {
   gap: 12px;
   overflow: hidden;
   padding: 20px 28px;
-  background: linear-gradient(135deg,#fff1ee,#f7e5e4);
+  background: linear-gradient(135deg, #fff1ee, #f7e5e4);
 }
 
 .offer-visual::before,
@@ -664,7 +680,7 @@ h1 em, h2 em {
   position: absolute;
   width: 150px;
   height: 150px;
-  border: 1px solid rgba(185,104,120,.16);
+  border: 1px solid rgba(185, 104, 120, .16);
   border-radius: 50%;
 }
 
@@ -691,16 +707,12 @@ h1 em, h2 em {
   width: 37%;
 }
 
-.offer-card:hover .offer-visual img {
-  transform: translateY(-4px);
-}
-
 .offer-plus {
   position: absolute;
   z-index: 2;
   left: 50%;
   top: 50%;
-  transform: translate(-50%,-50%);
+  transform: translate(-50%, -50%);
   display: grid;
   place-items: center;
   width: 30px;
@@ -713,6 +725,10 @@ h1 em, h2 em {
   font-weight: 700;
 }
 
+.offer-card:hover .offer-visual img {
+  transform: translateY(-4px);
+}
+
 .offer-card-content {
   flex: 1;
   min-height: 365px;
@@ -722,7 +738,7 @@ h1 em, h2 em {
   padding: 25px 24px;
 }
 
-.offer-card .offer-label {
+.offer-label {
   margin: 0 0 9px;
   color: var(--pink-dark);
   font-size: 9px;
@@ -734,7 +750,7 @@ h1 em, h2 em {
   min-height: 2.3em;
   margin: 0 0 10px;
   color: var(--brown);
-  font-size: clamp(22px,2.15vw,27px);
+  font-size: clamp(22px, 2.15vw, 27px);
   line-height: 1.15;
 }
 
@@ -763,7 +779,7 @@ h1 em, h2 em {
 .offer-price {
   margin: 15px 0 16px;
   color: var(--pink-dark);
-  font-family: Georgia,serif;
+  font-family: Georgia, serif;
   font-size: 15px;
   font-style: italic;
   font-weight: 700;
@@ -801,14 +817,14 @@ h1 em, h2 em {
   position: absolute;
   top: 202px;
   right: 20px;
-  color: rgba(77,48,42,.08);
-  font-family: Georgia,serif;
+  color: rgba(77, 48, 42, .08);
+  font-family: Georgia, serif;
   font-size: 43px;
+  pointer-events: none;
 }
 
 .offer-card-featured {
-  position: relative;
-  border: 2px solid rgba(185,104,120,.55);
+  border: 2px solid rgba(185, 104, 120, .55);
   background: var(--brown);
   transform: translateY(-8px);
 }
@@ -818,7 +834,7 @@ h1 em, h2 em {
 }
 
 .offer-card-featured .offer-visual {
-  background: linear-gradient(135deg,#f8e5e6,#f2d4d9);
+  background: linear-gradient(135deg, #f8e5e6, #f2d4d9);
 }
 
 .offer-card-featured .offer-card-content {
@@ -866,7 +882,7 @@ h1 em, h2 em {
   font-size: 8px;
   font-weight: 900;
   letter-spacing: 1.2px;
-  box-shadow: 0 4px 12px rgba(77,48,42,.08);
+  box-shadow: 0 4px 12px rgba(77, 48, 42, .08);
 }
 
 .offer-note {
@@ -877,7 +893,8 @@ h1 em, h2 em {
   line-height: 1.6;
 }
 
-/* 10. ABOUT US */
+/* ABOUT */
+
 .about-section {
   padding: 85px 9%;
   display: grid;
@@ -898,7 +915,7 @@ h1 em, h2 em {
 
 .about-team {
   display: grid;
-  grid-template-columns: repeat(3,minmax(0,1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   align-items: start;
   gap: 10px;
   width: 100%;
@@ -910,7 +927,7 @@ h1 em, h2 em {
   overflow: hidden;
   border-radius: 13px;
   background: white;
-  box-shadow: 0 8px 22px rgba(77,48,42,.09);
+  box-shadow: 0 8px 22px rgba(77, 48, 42, .09);
 }
 
 .team-member img {
@@ -930,8 +947,8 @@ h1 em, h2 em {
   background: white;
   color: var(--brown);
   text-align: center;
-  font-family: Georgia,serif;
-  font-size: clamp(10px,1.05vw,14px);
+  font-family: Georgia, serif;
+  font-size: clamp(10px, 1.05vw, 14px);
   font-weight: 700;
   line-height: 1.25;
   overflow-wrap: anywhere;
@@ -944,7 +961,7 @@ h1 em, h2 em {
   border-radius: 20px;
   background: var(--pink-pale);
   color: var(--pink-dark);
-  font-family: Georgia,serif;
+  font-family: Georgia, serif;
   font-size: 13px;
   font-style: italic;
 }
@@ -963,14 +980,15 @@ h1 em, h2 em {
   margin-top: 8px;
 }
 
-/* 11. SERVICES */
+/* SERVICES */
+
 .services-section {
   background: #f8eee7;
 }
 
 .service-grid {
   display: grid;
-  grid-template-columns: repeat(4,minmax(0,1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 16px;
   max-width: 1100px;
   margin: 0 auto;
@@ -982,7 +1000,7 @@ h1 em, h2 em {
   border-radius: 15px;
   background: white;
   text-align: center;
-  box-shadow: 0 8px 24px rgba(77,48,42,.06);
+  box-shadow: 0 8px 24px rgba(77, 48, 42, .06);
   transition: .28s ease;
 }
 
@@ -990,7 +1008,7 @@ h1 em, h2 em {
   transform: translateY(-7px);
   background: #fff1f3;
   border-color: #efc4cc;
-  box-shadow: 0 16px 34px rgba(169,87,107,.16);
+  box-shadow: 0 16px 34px rgba(169, 87, 107, .16);
 }
 
 .service-symbol {
@@ -1029,12 +1047,13 @@ h1 em, h2 em {
   font-size: 11px;
 }
 
-/* 12. CONTACT */
+/* CONTACT */
+
 .contact-section {
   position: relative;
   overflow: hidden;
   padding: 78px 7%;
-  background: linear-gradient(120deg,#eedce9,#f7e4df);
+  background: linear-gradient(120deg, #eedce9, #f7e4df);
   text-align: center;
 }
 
@@ -1048,7 +1067,7 @@ h1 em, h2 em {
 .contact-content h2 {
   margin: 0 0 15px;
   color: var(--brown);
-  font-size: clamp(35px,4.4vw,51px);
+  font-size: clamp(35px, 4.4vw, 51px);
   line-height: 1.12;
 }
 
@@ -1081,11 +1100,12 @@ h1 em, h2 em {
   position: absolute;
   top: 10px;
   right: 8%;
-  color: rgba(185,104,120,.17);
+  color: rgba(185, 104, 120, .17);
   font-size: 115px;
 }
 
-/* 13. FOOTER */
+/* FOOTER */
+
 .site-footer {
   padding: 30px 20px 22px;
   background: var(--brown);
@@ -1137,7 +1157,8 @@ h1 em, h2 em {
   font-size: 9px;
 }
 
-/* 14. TABLET RESPONSIVENESS */
+/* TABLET */
+
 @media (max-width: 1050px) {
   .site-header {
     padding-left: 3%;
@@ -1146,12 +1167,12 @@ h1 em, h2 em {
   }
 
   .brand img {
-    width: 180px;
-    height: 85px;
+    width: 175px;
+    height: 82px;
   }
 
   .main-nav {
-    gap: 3px;
+    gap: 2px;
   }
 
   .main-nav a {
@@ -1164,11 +1185,11 @@ h1 em, h2 em {
   }
 
   .product-grid {
-    grid-template-columns: repeat(3,minmax(0,1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   .featured-grid {
-    grid-template-columns: repeat(2,minmax(0,1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .offer-grid {
@@ -1180,7 +1201,8 @@ h1 em, h2 em {
   }
 }
 
-/* 15. MOBILE AND SMALL TABLETS */
+/* MOBILE AND SMALL TABLETS */
+
 @media (max-width: 760px) {
   html {
     scroll-padding-top: 15px;
@@ -1195,8 +1217,8 @@ h1 em, h2 em {
   }
 
   .brand img {
-    width: 210px;
-    height: 90px;
+    width: 195px;
+    height: 85px;
   }
 
   .main-nav {
@@ -1246,7 +1268,7 @@ h1 em, h2 em {
     gap: 7px;
   }
 
-  .hero-products .hero-photo {
+  .hero-photo {
     height: 285px;
   }
 
@@ -1264,7 +1286,7 @@ h1 em, h2 em {
 
   .product-grid,
   .featured-grid {
-    grid-template-columns: repeat(2,minmax(0,1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 15px;
   }
 
@@ -1282,7 +1304,7 @@ h1 em, h2 em {
   }
 
   .offer-grid {
-    grid-template-columns: repeat(2,minmax(0,1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     max-width: 650px;
   }
 
@@ -1316,20 +1338,21 @@ h1 em, h2 em {
 
   .team-member figcaption {
     min-height: 46px;
-    font-size: clamp(9px,2.5vw,12px);
+    font-size: clamp(9px, 2.5vw, 12px);
     padding: 6px 3px;
   }
 
   .service-grid {
-    grid-template-columns: repeat(2,minmax(0,1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
-/* 16. SMALL PHONES */
+/* SMALL PHONES */
+
 @media (max-width: 460px) {
   .brand img {
-    width: 185px;
-    height: 80px;
+    width: 175px;
+    height: 78px;
   }
 
   .main-nav {
@@ -1353,7 +1376,7 @@ h1 em, h2 em {
     gap: 5px;
   }
 
-  .hero-products .hero-photo {
+  .hero-photo {
     height: 225px;
   }
 
@@ -1383,7 +1406,7 @@ h1 em, h2 em {
   }
 
   .product-image {
-    height: 210px;
+    height: 215px;
   }
 
   .product-details p {
@@ -1442,11 +1465,14 @@ h1 em, h2 em {
   }
 }
 
-/* 17. ACCESSIBILITY AND REDUCED MOTION */
+/* KEYBOARD ACCESSIBILITY AND REDUCED MOTION */
+
 .button:focus-visible,
+.button-link:focus-visible,
 .filter-button:focus-visible,
 .header-order:focus-visible,
-.offer-order:focus-visible {
+.offer-order:focus-visible,
+.main-nav a:focus-visible {
   outline: 3px solid var(--pink);
   outline-offset: 3px;
 }
